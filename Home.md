@@ -34,8 +34,9 @@
 ## Crear clases a partir de la base de datos existente
 
 ### Crear un proyecto
-*mkdir proyecto*
-*cd proyecto*
+
+- mkdir proyecto
+- cd proyecto
 
 ### Crear un virtualizador
 *virtualenv env*
@@ -66,7 +67,9 @@ DATABASES = {
     }
 }
 ```
-### Inspeccionar base de datos y exportar resultados
+### Inspeccionar base de datos y exportar resultados.
+Para hacer el uso de una base de datos existente se utiliza el comando inspectdb el cual nos permite crear el modelado, el cual podemos utilizar para interactuar con la base de datos.
+
 *python manage.py inspectdb > mimodelo.py*
 
 ### Crear app autos
